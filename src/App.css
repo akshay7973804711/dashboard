@@ -1,0 +1,27 @@
+.mystyle{
+   min-height: "100vh",
+        display"flex",
+        alignItems "center",
+        justifyContent "center",
+    
+        /* color: dark ? "#ffffff" : "#000000",  // this is a condition to use dark them  */
+        transition "all 2s ease",
+}
+.mystyle2{
+
+            padding: "6px 12px",
+            borderRadius "4px",
+            border "none",
+          
+            cursor"pointer",
+       
+}
+.mystyle3{
+
+        
+          padding: "20px",
+          borderRadius "8px",
+          boxShadow "0 2px 6px rgba(0,0,0,0.2)",
+          width "300px",
+       
+}
